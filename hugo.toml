@@ -1,0 +1,20 @@
+baseURL = 'https://jjspano.github.io'
+title = "Joe's Terminal"
+theme = "terminal"
+languageCode = "en-us"
+
+[params]
+  contentTypeName = "posts"
+  themeColor = "orange"
+  showDirChangedText = true
+  
+  # The native theme switches to expand your viewport limits
+  fullWidthTheme = true
+  centerTheme = false
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 1

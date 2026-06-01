@@ -1,0 +1,10 @@
+/* Force the master layout wrapper to occupy the entire display area */
+.container {
+    max-width: 95% !important;
+    width: 95% !important;
+}
+
+/* Ensure the code blocks and content scale dynamically with it */
+.content {
+    max-width: 100% !important;
+}
